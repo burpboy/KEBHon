@@ -149,7 +149,7 @@ Lisensi belum ditentukan pada repositori ini. Silakan hubungi maintainer untuk i
 
 Kontak
 
-· Author: Dwi Joko Purwanto
+· Author: Joko Purnomo 
 · Repositori: https://github.com/burpboy/KEBHon
 
 ---
